@@ -35,9 +35,9 @@
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
-    "tsx": "^4.19.0",
-    "typescript": "^5.5.0",
-    "@types/node": "^22.0.0"
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.5.0"
   },
   "engines": {
     "node": ">=18"
